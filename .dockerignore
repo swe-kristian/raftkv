@@ -1,0 +1,9 @@
+.git
+bin
+data
+tmp
+*.md
+docs
+scripts
+Dockerfile
+Makefile

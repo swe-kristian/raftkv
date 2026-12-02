@@ -1,0 +1,9 @@
+/bin/
+/raftkv
+/chaos
+/raftkv-bench
+*.test
+*.out
+/data/
+/tmp/
+coverage.txt
