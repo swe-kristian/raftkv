@@ -102,9 +102,8 @@ linearization implies.
 
 ## Measured results
 
-All numbers below were measured on the sandbox used to build this release:
-2 CPU cores, 4 GB RAM, Linux 5.10, Go 1.23.4. The full method and raw output
-are in `docs/BENCHMARKS.md`.
+All numbers below were measured on a 2-core host with 4 GB RAM, Linux 5.10,
+and Go 1.23.4. The full method and raw output are in `docs/BENCHMARKS.md`.
 
 Three-node cluster, 1 KB values, writes only, 30 seconds after a 5 second
 warm-up:

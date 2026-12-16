@@ -12,9 +12,8 @@
 | etcd | 3.5.17 |
 | Filesystem | overlayfs |
 
-The machine is a shared sandbox, not a dedicated benchmark host. Absolute
-numbers are useful for comparing raftkv with etcd on the same box, not for
-capacity planning.
+The benchmark host is shared, not dedicated. Absolute numbers are useful for
+comparing raftkv with etcd on the same machine, not for capacity planning.
 
 ## Method
 
